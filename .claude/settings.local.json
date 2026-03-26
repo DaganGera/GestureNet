@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /d/gesturenet -maxdepth 2 -type f \\\\\\(-name *.py -o -name *.txt -o -name *.md -o -name *.json \\\\\\))",
+      "Bash(find /d/gesturenet -path /d/gesturenet/venv -prune -o -type f \\\\\\(-name *.py -o -name *.txt -o -name *.md -o -name *.json \\\\\\) -print)",
+      "Bash(find d:gesturenet -maxdepth 3 -type f -name *.py)",
+      "Bash(find /d/gesturenet/leapGestRecog -type d -name *palm*)",
+      "Bash(ls -d /d/gesturenet/leapGestRecog/leapgestrecog/leapGestRecog/*/)",
+      "Bash(for subj:*)",
+      "Bash(do echo:*)",
+      "Read(//d/gesturenet/leapGestRecog/leapgestrecog/leapGestRecog/**)",
+      "Bash(done)",
+      "Bash(python -c \"from PIL import Image; img = Image.open\\(''D:/gesturenet/leapGestRecog/leapgestrecog/leapGestRecog/00/01_palm/frame_00_01_0001.png''\\); print\\(f''Size: {img.size}, Mode: {img.mode}''\\)\")",
+      "Bash(\"D:/gesturenet/venv/Scripts/pip.exe\" list:*)",
+      "Bash(\"D:/gesturenet/venv/Scripts/python.exe\" -c \"import torch; print\\(f''PyTorch: {torch.__version__}''\\); print\\(f''CUDA available: {torch.cuda.is_available\\(\\)}''\\); print\\(f''CUDA device: {torch.cuda.get_device_name\\(0\\) if torch.cuda.is_available\\(\\) else \"\"None\"\"}''\\)\")",
+      "Bash(\"D:/gesturenet/venv/Scripts/python.exe\" --version)",
+      "Bash(python -c \"from PIL import Image; img = Image.open\\(''D:/gesturenet/leapGestRecog/leapgestrecog/leapGestRecog/00/01_palm/frame_00_01_0001.png''\\); print\\(f''Size: {img.size}, Mode: {img.mode}''\\); img2 = Image.open\\(''D:/gesturenet/leapGestRecog/leapgestrecog/leapGestRecog/05/07_ok/frame_05_07_0001.png''\\); print\\(f''Size: {img2.size}, Mode: {img2.mode}''\\)\")",
+      "Bash(venv/Scripts/python.exe -c \"import torch; print\\(''PyTorch:'', torch.__version__\\); print\\(''CUDA available:'', torch.cuda.is_available\\(\\)\\); print\\(''GPU:'', torch.cuda.get_device_name\\(0\\) if torch.cuda.is_available\\(\\) else ''None''\\)\")",
+      "Bash(nvidia-smi --query-gpu=name,driver_version,memory.total --format=csv,noheader)",
+      "Bash(venv/Scripts/pip.exe install:*)",
+      "Bash(venv/Scripts/python.exe --version)",
+      "Bash(venv/Scripts/pip.exe index:*)",
+      "Bash(wmic logicaldisk:*)",
+      "Read(//d/gesturenet/{print $2, $4/1073741824, $6/**)",
+      "Bash(powershell -Command \"Get-PSDrive -PSProvider FileSystem | Select-Object Name, @{N=''''Free\\(GB\\)'''';E={[math]::Round\\($_ree/1GB,1\\)}}, @{N=''''Used\\(GB\\)'''';E={[math]::Round\\($_sed/1GB,1\\)}}\")",
+      "Bash(mkdir -p \"d:/pip_tmp\")",
+      "Bash(TEMP=\"d:/pip_tmp\" TMP=\"d:/pip_tmp\" venv/Scripts/pip.exe install \"torch==2.6.0+cu124\" \"torchvision==0.21.0+cu124\" --index-url https://download.pytorch.org/whl/cu124 --cache-dir \"d:/pip_tmp/cache\")",
+      "Bash(venv/Scripts/python.exe model/cnn.py)",
+      "Bash(venv/Scripts/python.exe data/loader.py)",
+      "Bash(venv/Scripts/python.exe train.py)"
+    ]
+  }
+}
